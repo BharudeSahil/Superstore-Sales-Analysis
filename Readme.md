@@ -83,7 +83,7 @@ Sahil Bharude
 
 GitHub: https://github.com/BharudeSahil
 
-LinkedIn:
+LinkedIn: https://www.linkedin.com/in/sahilbharude/
 ...
 
 ---
