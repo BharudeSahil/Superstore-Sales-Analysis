@@ -33,7 +33,7 @@ The project answers the following business questions:
 
 ## Dashboard Preview
 
-![Dashboard](image.png)
+![Dashboard](screenshots/image.png)
 
 ---
 
